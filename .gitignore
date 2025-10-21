@@ -1,0 +1,54 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Test binary
+*.test
+
+# Output of go build
+*.o
+*.a
+
+# Data directory (runtime data)
+data/
+!data/.gitkeep
+
+# Some docs
+docs/
+examples/
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Go specific
+vendor/
+*.prof
+*.pprof
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+
+# Coverage reports
+coverage.txt
+coverage.html
+*.coverprofile
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS specific
+Thumbs.db
